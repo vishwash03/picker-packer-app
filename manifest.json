@@ -1,0 +1,20 @@
+{
+  "name": "WMS",
+  "short_name": "WMS",
+  "description": "Warehouse management system for order picking, packing, verification, and handover",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#111217",
+  "theme_color": "#111217",
+  "categories": ["business", "productivity"],
+  "icons": [
+    {
+      "src": "assets/wms-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
